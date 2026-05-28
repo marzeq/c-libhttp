@@ -52,6 +52,6 @@ app.listen(8080)
 
 20 lines for C vs 17 lines for JavaScript, not bad!
 
-Again, this is just a fun experiment to see how far we can push the C preprocessor so it lacks many features, and this is not how you should design a robust HTTP library in C anyways.
+Again, this is just a fun experiment to see how far we can push the C preprocessor, and this is not how you should design a robust HTTP library in C. It probably has many hidden bugs crawling around in the macro expansions, and it doesn't even support query parameter, but who cares, it's cool!
 
 Additionally, I cheated a bit and vendored-in my [utils.h](https://github.com/marzeq/c-utils) library for string views, builders and dynamic arrays, but it's mine anyways so who cares.
